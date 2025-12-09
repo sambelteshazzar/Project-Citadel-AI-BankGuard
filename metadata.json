@@ -1,0 +1,8 @@
+{
+  "name": "Project Citadel: AI BankGuard",
+  "description": "A Next-Gen AI-driven security dashboard for banking infrastructure, featuring Zero Trust architecture, real-time threat neutralization, and explainable AI transaction analysis.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
